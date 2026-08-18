@@ -117,15 +117,6 @@ A Vue-powered gallery for browsing high-quality wallpapers.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
 
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RezaParsian&show_icons=true&hide_border=true&theme=transparent" alt="Reza's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RezaParsian&layout=compact&hide_border=true&theme=transparent" alt="Reza's most used languages" />
-
-</div>
-
 ## Let's Connect
 
 I'm open to collaborating on **developer tools, AI integrations, Laravel applications, and Node.js packages**.

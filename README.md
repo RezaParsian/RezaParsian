@@ -26,6 +26,18 @@ I build practical tools for developers, AI-powered command-line experiences, and
 <tr>
 <td width="50%" valign="top">
 
+### [fa-sub](https://github.com/RezaParsian/fa-sub)
+
+Offline Persian subtitle generator in a single executable — TinyASR + Silero VAD, ~29 MB model, word-level timestamps, clean SRT/VTT/TXT output. No Python, Rust, or FFmpeg install needed.
+
+**Rust · TinyASR · ASR · Persian**
+
+[![GitHub release](https://img.shields.io/github/v/release/RezaParsian/fa-sub?style=flat-square)](https://github.com/RezaParsian/fa-sub/releases/latest)
+[![GitHub stars](https://img.shields.io/github/stars/RezaParsian/fa-sub?style=flat-square)](https://github.com/RezaParsian/fa-sub/stargazers)
+
+</td>
+<td width="50%" valign="top">
+
 ### [RpCli](https://github.com/RezaParsian/RpCli)
 
 An AI-powered coding CLI with interactive chat, local tools, plan and yolo modes, web search, commit-message generation, and an OpenAI-compatible local API.
@@ -36,6 +48,8 @@ An AI-powered coding CLI with interactive chat, local tools, plan and yolo modes
 [![GitHub stars](https://img.shields.io/github/stars/RezaParsian/RpCli?style=flat-square)](https://github.com/RezaParsian/RpCli/stargazers)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [DeepSeek PoW Solver](https://github.com/RezaParsian/DeepseekPowsolver)
@@ -47,8 +61,6 @@ A lightweight, zero-dependency Node.js module for solving DeepSeekHashV1 proof-o
 [![npm version](https://img.shields.io/npm/v/@rezaparsian/deepseek-pow-solver?style=flat-square)](https://www.npmjs.com/package/@rezaparsian/deepseek-pow-solver)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [DockerLaravel](https://github.com/RezaParsian/DockerLaravel)
@@ -58,6 +70,8 @@ A reusable Docker environment for Laravel projects with PHP-FPM, MySQL, Composer
 **Docker · PHP 8.4 · Laravel · MySQL**
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [JalaliExtension](https://github.com/RezaParsian/JalaliExtension)
@@ -67,8 +81,6 @@ A Chrome extension that expands quick shortcuts into current Jalali dates, Persi
 **JavaScript · Chrome Extension**
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [SoundCloud Downloader](https://github.com/RezaParsian/SoundCloudDownloader)
@@ -78,17 +90,6 @@ A lightweight Node.js package for resolving SoundCloud track metadata and downlo
 **JavaScript · Node.js · FFmpeg**
 
 [![GitHub stars](https://img.shields.io/github/stars/RezaParsian/SoundCloudDownloader?style=flat-square)](https://github.com/RezaParsian/SoundCloudDownloader/stargazers)
-
-</td>
-<td width="50%" valign="top">
-
-### [HD Wallpaper](https://github.com/RezaParsian/HdWallpaper)
-
-A Vue-powered gallery for browsing high-quality wallpapers.
-
-**Vue.js · Static Web App**
-
-[Open the live gallery →](https://rezaparsian.github.io/HdWallpaper/)
 
 </td>
 </tr>
